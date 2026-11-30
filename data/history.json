@@ -434,5 +434,15 @@
     "score": -3.9,
     "confidence": 23.4,
     "option_status": "BLOCKED_NO_RELIABLE_FREE_CHAIN"
+  },
+  {
+    "timestamp": "2026-11-30T06:17:15.219687+00:00",
+    "ist_time": "2026-11-30T11:47:15.219678+05:30",
+    "nifty": 25843.15,
+    "decision": "NO TRADE",
+    "contract": null,
+    "score": 4.1,
+    "confidence": 35.4,
+    "option_status": "BLOCKED_NO_RELIABLE_FREE_CHAIN"
   }
 ]
