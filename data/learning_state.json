@@ -1,38 +1,38 @@
 {
-  "updated_at": "2026-11-30T19:58:12.773992+00:00",
+  "updated_at": "2026-12-01T09:20:44.989643+00:00",
   "window": "1 month of 5-minute NIFTY data",
   "pattern_stats": {
     "MIDDAY": {
-      "samples": 430,
-      "wins": 260,
-      "hit_rate": 60.47
+      "samples": 453,
+      "wins": 269,
+      "hit_rate": 59.38
     },
     "CLOSE": {
-      "samples": 224,
-      "wins": 115,
-      "hit_rate": 51.34
+      "samples": 229,
+      "wins": 116,
+      "hit_rate": 50.66
     },
     "OPEN": {
-      "samples": 37,
-      "wins": 20,
-      "hit_rate": 54.05
+      "samples": 40,
+      "wins": 22,
+      "hit_rate": 55.0
     },
     "MORNING": {
-      "samples": 247,
+      "samples": 254,
       "wins": 140,
-      "hit_rate": 56.68
+      "hit_rate": 55.12
     }
   },
   "direction_stats": {
     "BEAR": {
-      "samples": 280,
-      "wins": 137,
-      "hit_rate": 48.93
+      "samples": 301,
+      "wins": 145,
+      "hit_rate": 48.17
     },
     "BULL": {
-      "samples": 658,
-      "wins": 398,
-      "hit_rate": 60.49
+      "samples": 675,
+      "wins": 402,
+      "hit_rate": 59.56
     }
   },
   "learning_rules": [
