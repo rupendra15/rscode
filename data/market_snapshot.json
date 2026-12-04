@@ -1,181 +1,181 @@
 {
   "owner": "Rupendra",
   "engine_version": "6.0",
-  "timestamp": "2026-12-03T08:21:31.689280+00:00",
-  "ist_time": "2026-12-03T13:51:31.689270+05:30",
+  "timestamp": "2026-12-04T06:52:09.935121+00:00",
+  "ist_time": "2026-12-04T12:22:09.935111+05:30",
   "market_open": true,
   "market_status": "MARKET OPEN",
   "decision": "NO TRADE",
   "decision_type": "ABSTAIN",
-  "signal_strength": 25.4,
-  "model_score": 1.6,
-  "confidence": 0.254,
-  "reason": "NO TRADE — insufficient synchronized public market inputs; options chain unavailable/not fresh; no liquid option candidate; historical validation gate not met; elevated event risk; evidence confluence below trade threshold; multi-timeframe direction is not aligned",
-  "nifty": 25603.65,
-  "vix": 15.6,
+  "signal_strength": 12.4,
+  "model_score": -1.65,
+  "confidence": 0.124,
+  "reason": "NO TRADE \u2014 insufficient synchronized public market inputs; options chain unavailable/not fresh; no liquid option candidate; historical validation gate not met; elevated event risk; evidence confluence below trade threshold; multi-timeframe direction is not aligned",
+  "nifty": 25693.45,
+  "vix": 15.49,
   "regime": "MIXED",
   "market": {
     "NIFTY": {
-      "price": 25603.65,
-      "change_pct": 0.02,
-      "ema20": 25573.44,
-      "ema50": 25581.18,
-      "rsi14": 77.59,
-      "atr14": 26.34,
+      "price": 25693.45,
+      "change_pct": -0.0,
+      "ema20": 25714.2,
+      "ema50": 25687.1,
+      "rsi14": 25.72,
+      "atr14": 23.88,
       "vwap": null,
-      "momentum5m_pct": 0.019,
-      "momentum15m_pct": -0.059,
+      "momentum5m_pct": -0.003,
+      "momentum15m_pct": -0.008,
       "high_5d": 26076.75,
-      "low_5d": 25480.8,
+      "low_5d": 25457.15,
       "volume": 0,
-      "bars": 357,
-      "bar_epoch": 1796286090,
-      "age_seconds": 1.8,
+      "bars": 339,
+      "bar_epoch": 1796367129,
+      "age_seconds": 1.0,
       "fresh": true
     },
     "VIX": {
-      "price": 15.6,
-      "change_pct": -0.06,
-      "ema20": 15.69,
-      "ema50": 15.69,
-      "rsi14": 31.94,
-      "atr14": 0.12,
+      "price": 15.49,
+      "change_pct": 0.03,
+      "ema20": 15.49,
+      "ema50": 15.53,
+      "rsi14": 57.2,
+      "atr14": 0.09,
       "vwap": null,
-      "momentum5m_pct": -0.064,
-      "momentum15m_pct": -0.351,
-      "high_5d": 16.86,
-      "low_5d": 14.49,
+      "momentum5m_pct": 0.032,
+      "momentum15m_pct": -0.048,
+      "high_5d": 16.69,
+      "low_5d": 14.34,
       "volume": 0,
-      "bars": 357,
-      "bar_epoch": 1796286090,
-      "age_seconds": 1.8,
+      "bars": 339,
+      "bar_epoch": 1796367128,
+      "age_seconds": 2.1,
       "fresh": true
     },
     "SPX": {
-      "price": 7401.26,
-      "change_pct": -0.02,
-      "ema20": 7413.33,
-      "ema50": 7412.8,
-      "rsi14": 25.84,
-      "atr14": 3.72,
-      "vwap": 7409.08,
-      "momentum5m_pct": -0.017,
-      "momentum15m_pct": -0.185,
+      "price": 7405.98,
+      "change_pct": -0.01,
+      "ema20": 7399.57,
+      "ema50": 7399.44,
+      "rsi14": 66.31,
+      "atr14": 5.27,
+      "vwap": 7392.98,
+      "momentum5m_pct": -0.006,
+      "momentum15m_pct": 0.132,
       "high_5d": 7427.36,
-      "low_5d": 6970.11,
+      "low_5d": 7211.46,
       "volume": 0,
       "bars": 356,
-      "bar_epoch": 1796245200,
-      "age_seconds": 40891.9,
+      "bar_epoch": 1796331600,
+      "age_seconds": 35530.2,
       "fresh": false
     },
     "NASDAQ": {
-      "price": 24689.01,
-      "change_pct": -0.01,
-      "ema20": 24738.41,
-      "ema50": 24727.96,
-      "rsi14": 28.09,
-      "atr14": 16.66,
-      "vwap": 24691.2,
-      "momentum5m_pct": -0.01,
-      "momentum15m_pct": -0.27,
-      "high_5d": 24841.13,
-      "low_5d": 22635.23,
+      "price": 24773.02,
+      "change_pct": -0.03,
+      "ema20": 24747.62,
+      "ema50": 24746.94,
+      "rsi14": 62.67,
+      "atr14": 25.17,
+      "vwap": 24722.01,
+      "momentum5m_pct": -0.029,
+      "momentum15m_pct": 0.188,
+      "high_5d": 24864.76,
+      "low_5d": 23690.6,
       "volume": 0,
       "bars": 356,
-      "bar_epoch": 1796245200,
-      "age_seconds": 40892.0,
+      "bar_epoch": 1796331600,
+      "age_seconds": 35530.3,
       "fresh": false
     },
     "USDINR": {
-      "price": 93.1,
-      "change_pct": -0.01,
-      "ema20": 93.05,
-      "ema50": 92.99,
-      "rsi14": 57.69,
-      "atr14": 0.05,
+      "price": 93.04,
+      "change_pct": 0.0,
+      "ema20": 92.99,
+      "ema50": 92.96,
+      "rsi14": 67.48,
+      "atr14": 0.04,
       "vwap": null,
-      "momentum5m_pct": -0.005,
-      "momentum15m_pct": -0.043,
+      "momentum5m_pct": 0.0,
+      "momentum15m_pct": 0.008,
       "high_5d": 93.2,
       "low_5d": 91.54,
       "volume": 0,
-      "bars": 452,
-      "bar_epoch": 1796286089,
-      "age_seconds": 3.0,
+      "bars": 444,
+      "bar_epoch": 1796367128,
+      "age_seconds": 2.3,
       "fresh": true
     },
     "CRUDE": {
-      "price": 86.63,
-      "change_pct": 0.01,
-      "ema20": 86.75,
-      "ema50": 86.79,
-      "rsi14": 44.9,
-      "atr14": 0.13,
-      "vwap": 86.79,
-      "momentum5m_pct": 0.012,
-      "momentum15m_pct": -0.012,
+      "price": 84.0,
+      "change_pct": 0.0,
+      "ema20": 83.9,
+      "ema50": 84.0,
+      "rsi14": 70.25,
+      "atr14": 0.14,
+      "vwap": 84.11,
+      "momentum5m_pct": 0.0,
+      "momentum15m_pct": 0.024,
       "high_5d": 88.09,
       "low_5d": 82.28,
       "volume": 0,
-      "bars": 938,
-      "bar_epoch": 1796285491,
-      "age_seconds": 601.2,
+      "bars": 1101,
+      "bar_epoch": 1796366517,
+      "age_seconds": 613.5,
       "fresh": false
     },
     "GOLD": {
-      "price": 3683.7,
-      "change_pct": -0.0,
-      "ema20": 3689.13,
-      "ema50": 3688.48,
-      "rsi14": 21.05,
-      "atr14": 4.15,
-      "vwap": 3692.17,
-      "momentum5m_pct": -0.003,
-      "momentum15m_pct": -0.068,
-      "high_5d": 3731.3,
+      "price": 3673.4,
+      "change_pct": 0.07,
+      "ema20": 3681.44,
+      "ema50": 3708.34,
+      "rsi14": 44.79,
+      "atr14": 5.99,
+      "vwap": 3724.14,
+      "momentum5m_pct": 0.074,
+      "momentum15m_pct": 0.071,
+      "high_5d": 3803.6,
       "low_5d": 3594.8,
       "volume": 0,
-      "bars": 938,
-      "bar_epoch": 1796285487,
-      "age_seconds": 605.2,
+      "bars": 1101,
+      "bar_epoch": 1796366526,
+      "age_seconds": 604.6,
       "fresh": false
     }
   },
   "structure": {
-    "ema9": 25588.238994019393,
-    "ema20": 25573.34016701772,
-    "ema50": 25581.14529486389,
-    "ema200": 25666.94990117388,
-    "rsi14": 77.47308410472368,
-    "atr14": 26.264090401785715,
-    "macd": 9.552953853210056,
-    "adx14": 63.23689745933505,
-    "bb_upper": 25634.164997381802,
-    "bb_mid": 25553.49248046875,
-    "bb_lower": 25472.8199635557,
-    "momentum1m": 0.0150382410797123,
-    "momentum5": 0.02500518874835045,
-    "momentum15": 0.412002631068753,
-    "momentum30": -0.1406031866805324,
+    "ema9": 25705.87818990003,
+    "ema20": 25714.190384290356,
+    "ema50": 25687.099298931924,
+    "ema200": 25690.606019447176,
+    "rsi14": 25.710016543038577,
+    "atr14": 23.881696428571427,
+    "macd": 0.20466676773139625,
+    "adx14": 47.692762622902336,
+    "bb_upper": 25814.378202861197,
+    "bb_mid": 25738.23515625,
+    "bb_lower": 25662.092109638805,
+    "momentum1m": -0.0027213203055542756,
+    "momentum5": -0.1173988835489137,
+    "momentum15": -0.36838267810722636,
+    "momentum30": 0.26458222357144123,
     "patterns": [
       "doji",
-      "double_bottom_candidate",
+      "double_top_candidate",
       "volatility_compression",
-      "triple_bottom_candidate",
-      "descending_triangle_candidate"
+      "triple_top_candidate",
+      "symmetrical_triangle_candidate"
     ],
-    "support_20": 25480.80078125,
-    "resistance_20": 25623.94921875,
-    "support_50": 25480.80078125,
-    "resistance_50": 25661.30078125
+    "support_20": 25684.05078125,
+    "resistance_20": 25800.5,
+    "support_50": 25457.150390625,
+    "resistance_50": 25802.349609375
   },
   "patterns": [
     "doji",
-    "double_bottom_candidate",
+    "double_top_candidate",
     "volatility_compression",
-    "triple_bottom_candidate",
-    "descending_triangle_candidate"
+    "triple_top_candidate",
+    "symmetrical_triangle_candidate"
   ],
   "option_data": {
     "status": "BLOCKED_NO_RELIABLE_FREE_CHAIN",
@@ -189,7 +189,7 @@
     "errors": [
       "query1.finance.yahoo.com: 401 Client Error: Unauthorized for url: https://query1.finance.yahoo.com/v7/finance/options/%5ENSEI",
       "query2.finance.yahoo.com: 401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/%5ENSEI",
-      "nse_public: 404 Client Error: Not Found for url: https://www.nseindia.in/not-found"
+      "nse_public: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/option-chain-indices?symbol=NIFTY"
     ]
   },
   "option_intelligence": {
@@ -198,12 +198,12 @@
   "candidate": null,
   "breadth": {
     "status": "UNAVAILABLE",
-    "error": "404 Client Error: Not Found for url: https://www.nseindia.in/not-found"
+    "error": "403 Client Error: Forbidden for url: https://www.nseindia.in/api/equity-stockIndices?index=NIFTY+50"
   },
   "sentiment": {
     "bias": "BEARISH",
-    "positive_terms": 2,
-    "negative_terms": 7,
+    "positive_terms": 0,
+    "negative_terms": 5,
     "risk_terms": [
       "rbi",
       "fed",
@@ -213,33 +213,32 @@
     "risk_level": "ELEVATED"
   },
   "fundamental": {
-    "status": "READY_PUBLIC_INDEX",
+    "status": "PARTIAL",
     "valuation": "NOT_INFERRED",
     "earnings": "NOT_INFERRED",
     "macro": "HEADLINE_LAYER",
-    "last": 25594.75,
-    "pChange": -0.29
+    "error": "403 Client Error: Forbidden for url: https://www.nseindia.in/api/allIndices"
   },
   "news": [
     {
-      "title": "Nifty’s 25,500 Test: RBI Rate Split and Fed Hike Bets Threaten December Rally - NiftyTrader",
+      "title": "Nifty\u2019s 25,500 Test: RBI Rate Split and Fed Hike Bets Threaten December Rally - NiftyTrader",
       "published": "Wed, 02 Dec 2026 10:04:19 GMT"
     },
     {
-      "title": "Nifty’s December Rally Faces Two Policy Tests as RBI Rate Decision and Fed Signals Raise Caution - Kotak Neo",
+      "title": "Nifty\u2019s December Rally Faces Two Policy Tests as RBI Rate Decision and Fed Signals Raise Caution - Kotak Neo",
       "published": "Wed, 02 Dec 2026 05:41:37 GMT"
     },
     {
-      "title": "Bank Nifty falls 1% as analysts expect 50 bps rate hike by RBI post-strong Q2 GDP - Moneycontrol.com",
-      "published": "Tue, 01 Dec 2026 06:06:16 GMT"
+      "title": "Indian Stock Market Falling Today: Nifty 25,692, Sensex Down 703 - Univest",
+      "published": "Fri, 27 Nov 2026 14:49:07 GMT"
     },
     {
-      "title": "ICICI Bank, Axis Bank lead Bank Nifty higher ahead of RBI, Fed Policy meetings - BusinessLine",
-      "published": "Mon, 30 Nov 2026 04:53:05 GMT"
+      "title": "Sensex, Nifty opening: Will markets rise or fall with RBI MPC decision today? - India Today",
+      "published": "Wed, 07 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "India VIX Falls 2.49% to 15.75 Despite Stock Market Decline Ahead of RBI Monetary Policy Meeting - Kotak Neo",
-      "published": "Tue, 01 Dec 2026 10:25:18 GMT"
+      "title": "India\u2019s Stock Market Slump: Oil, Fed and RBI Rate Hikes Explained - MarketExpress",
+      "published": "Tue, 13 Oct 2026 07:00:00 GMT"
     },
     {
       "title": "India markets regulator proposes changes to smooth options trading during volatility - Reuters",
@@ -254,122 +253,123 @@
       "published": "Mon, 16 Nov 2026 08:00:00 GMT"
     },
     {
-      "title": "India VIX Rises 68% in 47 Days; Gains 18% in the Last 3 Weeks strong - NiftyTrader",
-      "published": "Tue, 10 Nov 2026 08:00:00 GMT"
+      "title": "Options volumes on NSE, BSE decline over 50% during FY26 after SEBI crackdown - Futures & Options World (FOW)",
+      "published": "Fri, 07 Aug 2026 07:00:00 GMT"
     },
     {
       "title": "India Volatility Index Signals Expected 30-Day Market Swings - Multibagg AI",
       "published": "Fri, 20 Nov 2026 08:00:45 GMT"
     },
     {
-      "title": "Inflation, Rupee In Focus As RBI Likely To Hike Repo Rate Again - NDTV",
-      "published": "Thu, 03 Dec 2026 04:29:09 GMT"
+      "title": "Indian stocks, rupee rise as central bank intensifies inflation fight with 50-bp rate hike, bonds fall - Reuters",
+      "published": "Fri, 04 Dec 2026 06:13:10 GMT"
     },
     {
-      "title": "Indian rupee awaits RBI rate call as oil prices, foreign flows stay in focus - Reuters",
-      "published": "Mon, 30 Nov 2026 03:30:00 GMT"
+      "title": "RBI MPC decision today: Economists expect up to 50 bps repo rate hike - bfsi.economictimes.indiatimes.com",
+      "published": "Fri, 04 Dec 2026 04:05:49 GMT"
     },
     {
-      "title": "RBI Repo Rate: 50-bps Hike Favoured Amid Inflation Risks - Sarkaritel.com",
-      "published": "Wed, 02 Dec 2026 10:56:47 GMT"
+      "title": "RBI raise the Repo Rate by 50 bps to 6.00% in December, vs. 5.75% expected - FXStreet",
+      "published": "Fri, 04 Dec 2026 05:00:14 GMT"
     },
     {
-      "title": "Indian Rupee: Inflation pressures fuel RBI rate hike expectations - ING - www.tmgm.com",
-      "published": "Fri, 27 Nov 2026 10:36:48 GMT"
+      "title": "RBI set to raise interest rates in December, with hike size in focus - www.tmgm.com",
+      "published": "Fri, 04 Dec 2026 00:59:37 GMT"
     },
     {
-      "title": "Indian Rupee: Inflation pressures fuel RBI rate hike expectations - ING - FXStreet",
-      "published": "Fri, 27 Nov 2026 10:08:12 GMT"
+      "title": "RBI policy today: Will another rate hike derail stock market recovery? - Fortune India",
+      "published": "Fri, 04 Dec 2026 03:21:33 GMT"
     }
   ],
   "validation": {
-    "samples": 197,
-    "hit_rate": 43.7,
+    "samples": 170,
+    "hit_rate": 41.2,
     "method": "rolling 5m EMA20/EMA50 + RSI; 3-bar forward direction"
   },
   "validation_detail": {
     "5m": {
-      "samples": 197,
-      "hit_rate": 43.7
+      "samples": 170,
+      "hit_rate": 41.2
     },
     "15m": {
-      "samples": 99,
-      "hit_rate": 48.5
+      "samples": 100,
+      "hit_rate": 47.0
     },
     "combined": {
-      "samples": 296,
-      "hit_rate": 45.3,
+      "samples": 270,
+      "hit_rate": 43.3,
       "method": "walk-forward EMA20/EMA50 + RSI on 5m and 15m"
     }
   },
   "multi_timeframe": {
     "1m": {
       "status": "READY",
-      "close": 25601.85,
-      "ema20": 25596.48,
-      "ema50": 25578.11,
-      "rsi": 40.37,
-      "macd": 7.1896,
-      "adx": 15.58,
-      "direction": "BULLISH",
-      "patterns": [
-        "doji",
-        "ascending_triangle_candidate"
-      ],
-      "bar_epoch": 1796286093
-    },
-    "5m": {
-      "status": "READY",
-      "close": 25600.8,
-      "ema20": 25573.16,
-      "ema50": 25581.07,
-      "rsi": 77.26,
-      "macd": 9.4054,
-      "adx": 63.01,
-      "direction": "MIXED",
-      "patterns": [
-        "doji",
-        "double_bottom_candidate",
-        "volatility_compression",
-        "triple_bottom_candidate",
-        "descending_triangle_candidate"
-      ],
-      "bar_epoch": 1796286095
-    },
-    "15m": {
-      "status": "READY",
-      "close": 25600.8,
-      "ema20": 25590.11,
-      "ema50": 25646.39,
-      "rsi": 53.12,
-      "macd": -18.7623,
-      "adx": 2.32,
-      "direction": "MIXED",
-      "patterns": [
-        "doji",
-        "volatility_compression",
-        "triple_bottom_candidate",
-        "descending_triangle_candidate"
-      ],
-      "bar_epoch": 1796286095
-    },
-    "30m": {
-      "status": "READY",
-      "close": 25600.8,
-      "ema20": 25623.65,
-      "ema50": 25693.77,
-      "rsi": 49.57,
-      "macd": -47.4846,
-      "adx": 20.83,
+      "close": 25693.4,
+      "ema20": 25700.8,
+      "ema50": 25715.02,
+      "rsi": 51.49,
+      "macd": -5.5084,
+      "adx": 3.79,
       "direction": "BEARISH",
       "patterns": [
         "doji",
-        "double_bottom_candidate",
         "volatility_compression",
+        "converging_triangle_candidate",
+        "descending_triangle_candidate"
+      ],
+      "bar_epoch": 1796367130
+    },
+    "5m": {
+      "status": "READY",
+      "close": 25693.8,
+      "ema20": 25714.23,
+      "ema50": 25687.12,
+      "rsi": 25.77,
+      "macd": 0.2366,
+      "adx": 47.69,
+      "direction": "MIXED",
+      "patterns": [
+        "doji",
+        "double_top_candidate",
+        "volatility_compression",
+        "triple_top_candidate",
+        "symmetrical_triangle_candidate"
+      ],
+      "bar_epoch": 1796367132
+    },
+    "15m": {
+      "status": "READY",
+      "close": 25693.1,
+      "ema20": 25681.36,
+      "ema50": 25667.68,
+      "rsi": 59.71,
+      "macd": 27.3762,
+      "adx": 11.41,
+      "direction": "BULLISH",
+      "patterns": [
+        "doji",
+        "volatility_compression",
+        "triple_bottom_candidate"
+      ],
+      "bar_epoch": 1796367131
+    },
+    "30m": {
+      "status": "READY",
+      "close": 25693.8,
+      "ema20": 25668.97,
+      "ema50": 25692.81,
+      "rsi": 71.54,
+      "macd": 8.9314,
+      "adx": 20.12,
+      "direction": "MIXED",
+      "patterns": [
+        "doji",
+        "double_bottom_candidate",
+        "triple_top_candidate",
         "triple_bottom_candidate",
         "descending_triangle_candidate"
       ],
-      "bar_epoch": 1796286095
+      "bar_epoch": 1796367132
     },
     "confluence": {
       "ready": 4,
@@ -380,15 +380,15 @@
   },
   "plan": {},
   "evidence": [
-    "Structure: {'ema9': 25588.238994019393, 'ema20': 25573.34016701772, 'ema50': 25581.14529486389, 'ema200': 25666.94990117388, 'rsi14': 77.47308410472368, 'atr14': 26.264090401785715, 'macd': 9.552953853210056, 'adx14': 63.23689745933505, 'bb_upper': 25634.164997381802, 'bb_mid': 25553.49248046875, 'bb_lower': 25472.8199635557, 'momentum1m': 0.0150382410797123, 'momentum5': 0.02500518874835045, 'momentum15': 0.412002631068753, 'momentum30': -0.1406031866805324, 'patterns': ['doji', 'double_bottom_candidate', 'volatility_compression', 'triple_bottom_candidate', 'descending_triangle_candidate'], 'support_20': 25480.80078125, 'resistance_20': 25623.94921875, 'support_50': 25480.80078125, 'resistance_50': 25661.30078125}",
+    "Structure: {'ema9': 25705.87818990003, 'ema20': 25714.190384290356, 'ema50': 25687.099298931924, 'ema200': 25690.606019447176, 'rsi14': 25.710016543038577, 'atr14': 23.881696428571427, 'macd': 0.20466676773139625, 'adx14': 47.692762622902336, 'bb_upper': 25814.378202861197, 'bb_mid': 25738.23515625, 'bb_lower': 25662.092109638805, 'momentum1m': -0.0027213203055542756, 'momentum5': -0.1173988835489137, 'momentum15': -0.36838267810722636, 'momentum30': 0.26458222357144123, 'patterns': ['doji', 'double_top_candidate', 'volatility_compression', 'triple_top_candidate', 'symmetrical_triangle_candidate'], 'support_20': 25684.05078125, 'resistance_20': 25800.5, 'support_50': 25457.150390625, 'resistance_50': 25802.349609375}",
     "Options: {'status': 'UNAVAILABLE'}",
-    "Breadth: {'status': 'UNAVAILABLE', 'error': '404 Client Error: Not Found for url: https://www.nseindia.in/not-found'}",
-    "Sentiment: {'bias': 'BEARISH', 'positive_terms': 2, 'negative_terms': 7, 'risk_terms': ['rbi', 'fed', 'inflation', 'rate hike'], 'risk_level': 'ELEVATED'}",
-    "Fundamental/background: {'status': 'READY_PUBLIC_INDEX', 'valuation': 'NOT_INFERRED', 'earnings': 'NOT_INFERRED', 'macro': 'HEADLINE_LAYER', 'last': 25594.75, 'pChange': -0.29}",
-    "Validation: {'samples': 197, 'hit_rate': 43.7, 'method': 'rolling 5m EMA20/EMA50 + RSI; 3-bar forward direction'}",
-    "Multi-timeframe: {'1m': {'status': 'READY', 'close': 25601.85, 'ema20': 25596.48, 'ema50': 25578.11, 'rsi': 40.37, 'macd': 7.1896, 'adx': 15.58, 'direction': 'BULLISH', 'patterns': ['doji', 'ascending_triangle_candidate'], 'bar_epoch': 1796286093}, '5m': {'status': 'READY', 'close': 25600.8, 'ema20': 25573.16, 'ema50': 25581.07, 'rsi': 77.26, 'macd': 9.4054, 'adx': 63.01, 'direction': 'MIXED', 'patterns': ['doji', 'double_bottom_candidate', 'volatility_compression', 'triple_bottom_candidate', 'descending_triangle_candidate'], 'bar_epoch': 1796286095}, '15m': {'status': 'READY', 'close': 25600.8, 'ema20': 25590.11, 'ema50': 25646.39, 'rsi': 53.12, 'macd': -18.7623, 'adx': 2.32, 'direction': 'MIXED', 'patterns': ['doji', 'volatility_compression', 'triple_bottom_candidate', 'descending_triangle_candidate'], 'bar_epoch': 1796286095}, '30m': {'status': 'READY', 'close': 25600.8, 'ema20': 25623.65, 'ema50': 25693.77, 'rsi': 49.57, 'macd': -47.4846, 'adx': 20.83, 'direction': 'BEARISH', 'patterns': ['doji', 'double_bottom_candidate', 'volatility_compression', 'triple_bottom_candidate', 'descending_triangle_candidate'], 'bar_epoch': 1796286095}, 'confluence': {'ready': 4, 'bullish': 1, 'bearish': 1, 'direction': 'MIXED'}}",
+    "Breadth: {'status': 'UNAVAILABLE', 'error': '403 Client Error: Forbidden for url: https://www.nseindia.in/api/equity-stockIndices?index=NIFTY+50'}",
+    "Sentiment: {'bias': 'BEARISH', 'positive_terms': 0, 'negative_terms': 5, 'risk_terms': ['rbi', 'fed', 'inflation', 'rate hike'], 'risk_level': 'ELEVATED'}",
+    "Fundamental/background: {'status': 'PARTIAL', 'valuation': 'NOT_INFERRED', 'earnings': 'NOT_INFERRED', 'macro': 'HEADLINE_LAYER', 'error': '403 Client Error: Forbidden for url: https://www.nseindia.in/api/allIndices'}",
+    "Validation: {'samples': 170, 'hit_rate': 41.2, 'method': 'rolling 5m EMA20/EMA50 + RSI; 3-bar forward direction'}",
+    "Multi-timeframe: {'1m': {'status': 'READY', 'close': 25693.4, 'ema20': 25700.8, 'ema50': 25715.02, 'rsi': 51.49, 'macd': -5.5084, 'adx': 3.79, 'direction': 'BEARISH', 'patterns': ['doji', 'volatility_compression', 'converging_triangle_candidate', 'descending_triangle_candidate'], 'bar_epoch': 1796367130}, '5m': {'status': 'READY', 'close': 25693.8, 'ema20': 25714.23, 'ema50': 25687.12, 'rsi': 25.77, 'macd': 0.2366, 'adx': 47.69, 'direction': 'MIXED', 'patterns': ['doji', 'double_top_candidate', 'volatility_compression', 'triple_top_candidate', 'symmetrical_triangle_candidate'], 'bar_epoch': 1796367132}, '15m': {'status': 'READY', 'close': 25693.1, 'ema20': 25681.36, 'ema50': 25667.68, 'rsi': 59.71, 'macd': 27.3762, 'adx': 11.41, 'direction': 'BULLISH', 'patterns': ['doji', 'volatility_compression', 'triple_bottom_candidate'], 'bar_epoch': 1796367131}, '30m': {'status': 'READY', 'close': 25693.8, 'ema20': 25668.97, 'ema50': 25692.81, 'rsi': 71.54, 'macd': 8.9314, 'adx': 20.12, 'direction': 'MIXED', 'patterns': ['doji', 'double_bottom_candidate', 'triple_top_candidate', 'triple_bottom_candidate', 'descending_triangle_candidate'], 'bar_epoch': 1796367132}, 'confluence': {'ready': 4, 'bullish': 1, 'bearish': 1, 'direction': 'MIXED'}}",
     "Option Greeks: {}",
-    "Global: {'SPX': -0.02, 'NASDAQ': -0.01, 'USDINR': -0.01, 'CRUDE': 0.01, 'GOLD': -0.0}"
+    "Global: {'SPX': -0.01, 'NASDAQ': -0.03, 'USDINR': 0.0, 'CRUDE': 0.0, 'GOLD': 0.07}"
   ],
   "previous_decision": null,
   "journal_stats": {
@@ -401,7 +401,7 @@
   },
   "learning": {
     "lessons": {},
-    "last_updated": "2026-12-03T08:21:37.249598+00:00",
+    "last_updated": "2026-12-04T06:52:13.725273+00:00",
     "method": "Outcome audit by validated signal, exit reason, market regime and option-contract liquidity. No self-modifying rule is allowed to silently change live criteria."
   },
   "data_quality": {
@@ -427,49 +427,5 @@
     "learning_engine": "ACTIVE",
     "decision_engine": "ACTIVE"
   },
-  "open_trade": null,
-  "nse_live": {
-    "source": "NSE CM Market MCP",
-    "retrieved_at": "2026-12-04T05:36:32Z",
-    "tool_count": 18,
-    "tools": [
-      "cm_get_live_market_data",
-      "cm_get_equity_stocks",
-      "nse_get_losers",
-      "cm_get_call_auction_stocks",
-      "cm_get_bond_stocks",
-      "cm_get_live_gainers",
-      "nse_get_gainers",
-      "cm_get_data_status",
-      "cm_get_stock_quote",
-      "cm_get_closing_bell",
-      "cm_get_index_quote",
-      "cm_get_open_bell",
-      "cm_get_sme_stocks",
-      "cm_get_market_wrap",
-      "cm_get_live_losers",
-      "cm_get_live_indices",
-      "nse_get_market_movers",
-      "cm_get_allstocks_status"
-    ],
-    "tool": "cm_get_live_market_data",
-    "arguments": {
-      "index": "NIFTY 50"
-    },
-    "response": {
-      "jsonrpc": "2.0",
-      "id": 3,
-      "result": {
-        "content": [
-          {
-            "type": "text",
-            "text": "{\"error\":\"Invalid index 'NIFTY 50'. Valid values: gainers, loosers\"}"
-          }
-        ],
-        "isError": false
-      }
-    }
-  },
-  "live_data_source": "NSE CM Market MCP",
-  "live_data_note": "NSE states CM Market Live is typically 1-3 minutes behind real-time."
+  "open_trade": null
 }
