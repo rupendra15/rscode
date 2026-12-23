@@ -1,16 +1,396 @@
 {
   "owner": "Rupendra",
-  "engine_version": "7.0",
-  "timestamp": "2026-12-23T01:47:35.062146+00:00",
-  "ist_time": "2026-12-23T07:17:35.062135+05:30",
-  "market_open": false,
-  "market_status": "MARKET CLOSED",
-  "decision": "MARKET CLOSED",
-  "decision_type": "SESSION_STATE",
-  "signal_strength": 0,
-  "model_score": null,
-  "confidence": null,
-  "reason": "Research continues outside session; final trade decision disabled.",
+  "engine_version": "6.0",
+  "timestamp": "2026-12-23T07:55:35.943683+00:00",
+  "ist_time": "2026-12-23T13:25:35.943674+05:30",
+  "market_open": true,
+  "market_status": "MARKET OPEN",
+  "decision": "NO TRADE",
+  "decision_type": "ABSTAIN",
+  "signal_strength": 58.4,
+  "model_score": 4.85,
+  "confidence": 0.584,
+  "reason": "NO TRADE \u2014 insufficient synchronized public market inputs; options chain unavailable/not fresh; no liquid option candidate; elevated event risk; evidence confluence below trade threshold; multi-timeframe direction is not aligned",
+  "nifty": 25441.4,
+  "vix": 13.15,
+  "regime": "BULLISH",
+  "market": {
+    "NIFTY": {
+      "price": 25441.4,
+      "change_pct": -0.04,
+      "ema20": 25425.85,
+      "ema50": 25404.15,
+      "rsi14": 76.23,
+      "atr14": 20.34,
+      "vwap": null,
+      "momentum5m_pct": -0.04,
+      "momentum15m_pct": -0.042,
+      "high_5d": 25819.05,
+      "low_5d": 25247.95,
+      "volume": 0,
+      "bars": 351,
+      "bar_epoch": 1798012535,
+      "age_seconds": 1.1,
+      "fresh": true
+    },
+    "VIX": {
+      "price": 13.15,
+      "change_pct": 0.08,
+      "ema20": 13.17,
+      "ema50": 13.26,
+      "rsi14": 39.09,
+      "atr14": 0.07,
+      "vwap": null,
+      "momentum5m_pct": 0.076,
+      "momentum15m_pct": 0.152,
+      "high_5d": 14.95,
+      "low_5d": 13.04,
+      "volume": 0,
+      "bars": 351,
+      "bar_epoch": 1798012534,
+      "age_seconds": 2.2,
+      "fresh": true
+    },
+    "SPX": {
+      "price": 7318.07,
+      "change_pct": 0.03,
+      "ema20": 7309.12,
+      "ema50": 7306.7,
+      "rsi14": 76.32,
+      "atr14": 3.78,
+      "vwap": 7304.36,
+      "momentum5m_pct": 0.03,
+      "momentum15m_pct": 0.088,
+      "high_5d": 7366.67,
+      "low_5d": 6885.91,
+      "volume": 0,
+      "bars": 391,
+      "bar_epoch": 1797973200,
+      "age_seconds": 39336.3,
+      "fresh": false
+    },
+    "NASDAQ": {
+      "price": 24745.98,
+      "change_pct": 0.02,
+      "ema20": 24707.17,
+      "ema50": 24702.41,
+      "rsi14": 67.52,
+      "atr14": 17.36,
+      "vwap": 24687.69,
+      "momentum5m_pct": 0.015,
+      "momentum15m_pct": 0.14,
+      "high_5d": 25171.47,
+      "low_5d": 23046.09,
+      "volume": 0,
+      "bars": 391,
+      "bar_epoch": 1797973200,
+      "age_seconds": 39336.3,
+      "fresh": false
+    },
+    "USDINR": {
+      "price": 92.83,
+      "change_pct": -0.0,
+      "ema20": 92.85,
+      "ema50": 92.85,
+      "rsi14": 37.37,
+      "atr14": 0.03,
+      "vwap": null,
+      "momentum5m_pct": -0.003,
+      "momentum15m_pct": -0.016,
+      "high_5d": 93.01,
+      "low_5d": 92.08,
+      "volume": 0,
+      "bars": 434,
+      "bar_epoch": 1798012534,
+      "age_seconds": 2.4,
+      "fresh": true
+    },
+    "CRUDE": {
+      "price": 82.98,
+      "change_pct": 0.01,
+      "ema20": 83.29,
+      "ema50": 83.61,
+      "rsi14": 14.63,
+      "atr14": 0.11,
+      "vwap": 83.81,
+      "momentum5m_pct": 0.012,
+      "momentum15m_pct": -0.144,
+      "high_5d": 85.08,
+      "low_5d": 79.85,
+      "volume": 0,
+      "bars": 835,
+      "bar_epoch": 1798011934,
+      "age_seconds": 602.5,
+      "fresh": false
+    },
+    "GOLD": {
+      "price": 3621.9,
+      "change_pct": -0.0,
+      "ema20": 3613.87,
+      "ema50": 3612.5,
+      "rsi14": 80.52,
+      "atr14": 3.44,
+      "vwap": 3613.58,
+      "momentum5m_pct": -0.003,
+      "momentum15m_pct": 0.116,
+      "high_5d": 3708.0,
+      "low_5d": 3583.9,
+      "volume": 0,
+      "bars": 840,
+      "bar_epoch": 1798011933,
+      "age_seconds": 603.6,
+      "fresh": false
+    }
+  },
+  "structure": {
+    "ema9": 25444.346479309334,
+    "ema20": 25425.853857349815,
+    "ema50": 25404.150215951187,
+    "ema200": 25456.045290160702,
+    "rsi14": 76.23254047515226,
+    "atr14": 20.3359375,
+    "macd": 20.496935722643684,
+    "adx14": 81.61816774533538,
+    "bb_upper": 25495.128659938655,
+    "bb_mid": 25418.05244140625,
+    "bb_lower": 25340.976222873844,
+    "momentum1m": -0.039681784472422876,
+    "momentum5": -0.0701105074776387,
+    "momentum15": 0.3463049925957362,
+    "momentum30": 0.26068862622044,
+    "patterns": [
+      "doji",
+      "volatility_compression",
+      "triple_bottom_candidate",
+      "ascending_triangle_candidate"
+    ],
+    "support_20": 25344.900390625,
+    "resistance_20": 25468.0,
+    "support_50": 25312.5,
+    "resistance_50": 25471.94921875
+  },
+  "patterns": [
+    "doji",
+    "volatility_compression",
+    "triple_bottom_candidate",
+    "ascending_triangle_candidate"
+  ],
+  "option_data": {
+    "status": "BLOCKED_NO_RELIABLE_FREE_CHAIN",
+    "source": "public-free-fallback",
+    "calls": [],
+    "puts": [],
+    "pcr": null,
+    "max_pain": null,
+    "count": 0,
+    "fresh": false,
+    "errors": [
+      "query1.finance.yahoo.com: 401 Client Error: Unauthorized for url: https://query1.finance.yahoo.com/v7/finance/options/%5ENSEI",
+      "query2.finance.yahoo.com: 401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/%5ENSEI",
+      "nse_public: 404 Client Error: Not Found for url: https://www.nseindia.in/not-found"
+    ]
+  },
+  "option_intelligence": {
+    "status": "UNAVAILABLE"
+  },
+  "candidate": null,
+  "breadth": {
+    "status": "UNAVAILABLE",
+    "error": "404 Client Error: Not Found for url: https://www.nseindia.in/not-found"
+  },
+  "sentiment": {
+    "bias": "BEARISH",
+    "positive_terms": 0,
+    "negative_terms": 5,
+    "risk_terms": [
+      "rbi",
+      "fed",
+      "inflation",
+      "cpi",
+      "rate hike"
+    ],
+    "risk_level": "ELEVATED"
+  },
+  "fundamental": {
+    "status": "READY_PUBLIC_INDEX",
+    "valuation": "NOT_INFERRED",
+    "earnings": "NOT_INFERRED",
+    "macro": "HEADLINE_LAYER",
+    "last": 25453.1,
+    "pChange": -0.05
+  },
+  "news": [
+    {
+      "title": "Pre-Market 07 December 2026: GIFT Nifty Hints at a Positive Start After RBI Rate Hike As Investors Track Fed Policy - Kotak Neo",
+      "published": "Mon, 07 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Nifty\u2019s 25,500 Test: RBI Rate Split and Fed Hike Bets Threaten December Rally - NiftyTrader",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "RBI Policy, US Fed Meeting, India CPI data among key triggers to drive stock market this week - bfsi.economictimes.indiatimes.com",
+      "published": "Sun, 06 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Double blow coming for Nifty bulls? Why RBI rate call and Fed signals put December rally at risk - The Economic Times",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Trade Setup For Dec 3: Nifty Hurdle Back At 25,800 On RBI Jitters. Can Bulls Trounce Profit Booking? - NDTV Profit",
+      "published": "Wed, 02 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "India INX To Commence Trading In Gold Options From August 30 - NDTV Profit",
+      "published": "Sat, 19 Dec 2026 02:53:01 GMT"
+    },
+    {
+      "title": "India markets regulator proposes changes to smooth options trading during volatility - Reuters",
+      "published": "Tue, 26 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Indian market volatility eases as traders adapt to new closing auction - Yahoo Finance Singapore",
+      "published": "Thu, 06 Aug 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Options trading on Indian exchanges jumps over 40% in October as volatility returns - Moneycontrol.com",
+      "published": "Wed, 28 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Sebi looks to plug gaps in options trading during market volatility - Business Standard",
+      "published": "Mon, 25 May 2026 07:00:00 GMT"
+    },
+    {
+      "title": "Indian Rupee faces cross currents as higher G-Sec yields and RBI hike bets collide - FXStreet",
+      "published": "Mon, 21 Dec 2026 08:58:46 GMT"
+    },
+    {
+      "title": "Indian rupee awaits RBI rate call as oil prices, foreign flows stay in focus - Reuters",
+      "published": "Sun, 29 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Axis Bank sees rupee at 100 against dollar by Dec 2027, expects another 50 bps rate hike in FY28 - bfsi.economictimes.indiatimes.com",
+      "published": "Thu, 17 Dec 2026 12:06:39 GMT"
+    },
+    {
+      "title": "Traders see RBI nearing end of rate hikes despite inflation concerns - Business Standard",
+      "published": "Mon, 14 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Axis Bank: Rupee to 100 by 2027, RBI Rate Hike in FY28 - Rediff Money",
+      "published": "Thu, 17 Dec 2026 11:02:19 GMT"
+    }
+  ],
+  "validation": {
+    "samples": 185,
+    "hit_rate": 56.8,
+    "method": "rolling 5m EMA20/EMA50 + RSI; 3-bar forward direction"
+  },
+  "validation_detail": {
+    "5m": {
+      "samples": 185,
+      "hit_rate": 56.8
+    },
+    "15m": {
+      "samples": 117,
+      "hit_rate": 51.3
+    },
+    "combined": {
+      "samples": 302,
+      "hit_rate": 54.6,
+      "method": "walk-forward EMA20/EMA50 + RSI on 5m and 15m"
+    }
+  },
+  "multi_timeframe": {
+    "1m": {
+      "status": "READY",
+      "close": 25443.4,
+      "ema20": 25452.87,
+      "ema50": 25443.16,
+      "rsi": 29.04,
+      "macd": 0.6544,
+      "adx": 42.54,
+      "direction": "MIXED",
+      "patterns": [
+        "doji",
+        "breakdown",
+        "ascending_triangle_candidate"
+      ],
+      "bar_epoch": 1798012531
+    },
+    "5m": {
+      "status": "READY",
+      "close": 25439.3,
+      "ema20": 25425.65,
+      "ema50": 25404.07,
+      "rsi": 75.1,
+      "macd": 20.3294,
+      "adx": 78.46,
+      "direction": "BULLISH",
+      "patterns": [
+        "doji",
+        "volatility_compression",
+        "triple_bottom_candidate",
+        "ascending_triangle_candidate"
+      ],
+      "bar_epoch": 1798012539
+    },
+    "15m": {
+      "status": "READY",
+      "close": 25439.5,
+      "ema20": 25408.95,
+      "ema50": 25436.19,
+      "rsi": 59.96,
+      "macd": 8.971,
+      "adx": 22.89,
+      "direction": "MIXED",
+      "patterns": [
+        "doji",
+        "double_bottom_candidate",
+        "volatility_compression",
+        "converging_triangle_candidate",
+        "triple_bottom_candidate",
+        "symmetrical_triangle_candidate"
+      ],
+      "bar_epoch": 1798012540
+    },
+    "30m": {
+      "status": "READY",
+      "close": 25439.3,
+      "ema20": 25424.05,
+      "ema50": 25504.39,
+      "rsi": 62.59,
+      "macd": -23.2518,
+      "adx": 24.77,
+      "direction": "MIXED",
+      "patterns": [
+        "doji",
+        "double_bottom_candidate",
+        "volatility_compression",
+        "triple_bottom_candidate",
+        "symmetrical_triangle_candidate"
+      ],
+      "bar_epoch": 1798012539
+    },
+    "confluence": {
+      "ready": 4,
+      "bullish": 1,
+      "bearish": 0,
+      "direction": "MIXED"
+    }
+  },
+  "plan": {},
+  "evidence": [
+    "Structure: {'ema9': 25444.346479309334, 'ema20': 25425.853857349815, 'ema50': 25404.150215951187, 'ema200': 25456.045290160702, 'rsi14': 76.23254047515226, 'atr14': 20.3359375, 'macd': 20.496935722643684, 'adx14': 81.61816774533538, 'bb_upper': 25495.128659938655, 'bb_mid': 25418.05244140625, 'bb_lower': 25340.976222873844, 'momentum1m': -0.039681784472422876, 'momentum5': -0.0701105074776387, 'momentum15': 0.3463049925957362, 'momentum30': 0.26068862622044, 'patterns': ['doji', 'volatility_compression', 'triple_bottom_candidate', 'ascending_triangle_candidate'], 'support_20': 25344.900390625, 'resistance_20': 25468.0, 'support_50': 25312.5, 'resistance_50': 25471.94921875}",
+    "Options: {'status': 'UNAVAILABLE'}",
+    "Breadth: {'status': 'UNAVAILABLE', 'error': '404 Client Error: Not Found for url: https://www.nseindia.in/not-found'}",
+    "Sentiment: {'bias': 'BEARISH', 'positive_terms': 0, 'negative_terms': 5, 'risk_terms': ['rbi', 'fed', 'inflation', 'cpi', 'rate hike'], 'risk_level': 'ELEVATED'}",
+    "Fundamental/background: {'status': 'READY_PUBLIC_INDEX', 'valuation': 'NOT_INFERRED', 'earnings': 'NOT_INFERRED', 'macro': 'HEADLINE_LAYER', 'last': 25453.1, 'pChange': -0.05}",
+    "Validation: {'samples': 185, 'hit_rate': 56.8, 'method': 'rolling 5m EMA20/EMA50 + RSI; 3-bar forward direction'}",
+    "Multi-timeframe: {'1m': {'status': 'READY', 'close': 25443.4, 'ema20': 25452.87, 'ema50': 25443.16, 'rsi': 29.04, 'macd': 0.6544, 'adx': 42.54, 'direction': 'MIXED', 'patterns': ['doji', 'breakdown', 'ascending_triangle_candidate'], 'bar_epoch': 1798012531}, '5m': {'status': 'READY', 'close': 25439.3, 'ema20': 25425.65, 'ema50': 25404.07, 'rsi': 75.1, 'macd': 20.3294, 'adx': 78.46, 'direction': 'BULLISH', 'patterns': ['doji', 'volatility_compression', 'triple_bottom_candidate', 'ascending_triangle_candidate'], 'bar_epoch': 1798012539}, '15m': {'status': 'READY', 'close': 25439.5, 'ema20': 25408.95, 'ema50': 25436.19, 'rsi': 59.96, 'macd': 8.971, 'adx': 22.89, 'direction': 'MIXED', 'patterns': ['doji', 'double_bottom_candidate', 'volatility_compression', 'converging_triangle_candidate', 'triple_bottom_candidate', 'symmetrical_triangle_candidate'], 'bar_epoch': 1798012540}, '30m': {'status': 'READY', 'close': 25439.3, 'ema20': 25424.05, 'ema50': 25504.39, 'rsi': 62.59, 'macd': -23.2518, 'adx': 24.77, 'direction': 'MIXED', 'patterns': ['doji', 'double_bottom_candidate', 'volatility_compression', 'triple_bottom_candidate', 'symmetrical_triangle_candidate'], 'bar_epoch': 1798012539}, 'confluence': {'ready': 4, 'bullish': 1, 'bearish': 0, 'direction': 'MIXED'}}",
+    "Option Greeks: {}",
+    "Global: {'SPX': 0.03, 'NASDAQ': 0.02, 'USDINR': -0.0, 'CRUDE': 0.01, 'GOLD': -0.0}"
+  ],
   "previous_decision": null,
   "journal_stats": {
     "closed": 0,
@@ -22,63 +402,31 @@
   },
   "learning": {
     "lessons": {},
-    "last_updated": "2026-12-23T01:47:35.328297+00:00",
+    "last_updated": "2026-12-23T07:55:41.733642+00:00",
     "method": "Outcome audit by validated signal, exit reason, market regime and option-contract liquidity. No self-modifying rule is allowed to silently change live criteria."
+  },
+  "data_quality": {
+    "fresh_sources": 3,
+    "public_data_only": true,
+    "tick_live": false,
+    "options_verified": false,
+    "trade_gate": false,
+    "multi_timeframe_verified": false,
+    "greeks_verified": false
   },
   "research_state": {
     "evidence_engine": "ACTIVE",
-    "pattern_engine": "ACTIVE",
+    "technical_engine": "ACTIVE",
+    "multi_timeframe_engine": "ACTIVE",
+    "chart_pattern_engine": "ACTIVE",
+    "greeks_engine": "ACTIVE",
+    "options_engine": "WAITING",
     "sentiment_engine": "ACTIVE",
     "fundamental_engine": "ACTIVE_PUBLIC_BACKGROUND",
+    "breadth_engine": "WAITING",
+    "validation_engine": "ACTIVE",
     "learning_engine": "ACTIVE",
-    "decision_engine": "OFF_OUTSIDE_SESSION"
+    "decision_engine": "ACTIVE"
   },
-  "data_quality": {
-    "status": "SESSION_CLOSED"
-  },
-  "open_trade": null,
-  "nse_live": {
-    "source": "NSE CM Market MCP",
-    "retrieved_at": "2026-12-23T07:46:31Z",
-    "tool_count": 18,
-    "tools": [
-      "cm_get_live_market_data",
-      "cm_get_equity_stocks",
-      "nse_get_losers",
-      "cm_get_call_auction_stocks",
-      "cm_get_bond_stocks",
-      "cm_get_live_gainers",
-      "nse_get_gainers",
-      "cm_get_data_status",
-      "cm_get_stock_quote",
-      "cm_get_closing_bell",
-      "cm_get_index_quote",
-      "cm_get_open_bell",
-      "cm_get_sme_stocks",
-      "cm_get_market_wrap",
-      "cm_get_live_losers",
-      "cm_get_live_indices",
-      "nse_get_market_movers",
-      "cm_get_allstocks_status"
-    ],
-    "tool": "cm_get_live_market_data",
-    "arguments": {
-      "index": "NIFTY 50"
-    },
-    "response": {
-      "jsonrpc": "2.0",
-      "id": 3,
-      "result": {
-        "content": [
-          {
-            "type": "text",
-            "text": "{\"error\":\"Invalid index 'NIFTY 50'. Valid values: gainers, loosers\"}"
-          }
-        ],
-        "isError": false
-      }
-    }
-  },
-  "live_data_source": "NSE CM Market MCP",
-  "live_data_note": "NSE states CM Market Live is typically 1-3 minutes behind real-time."
+  "open_trade": null
 }
