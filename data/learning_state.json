@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-24T05:39:54.327386+00:00",
+  "updated_at": "2026-12-24T13:19:36.797325+00:00",
   "window": "1 month of 5-minute NIFTY data",
   "pattern_stats": {
     "MIDDAY": {
-      "samples": 413,
-      "wins": 207,
-      "hit_rate": 50.12
+      "samples": 439,
+      "wins": 221,
+      "hit_rate": 50.34
     },
     "CLOSE": {
-      "samples": 224,
-      "wins": 107,
-      "hit_rate": 47.77
+      "samples": 236,
+      "wins": 113,
+      "hit_rate": 47.88
     },
     "MORNING": {
       "samples": 259,
@@ -25,9 +25,9 @@
   },
   "direction_stats": {
     "BEAR": {
-      "samples": 510,
-      "wins": 257,
-      "hit_rate": 50.39
+      "samples": 548,
+      "wins": 277,
+      "hit_rate": 50.55
     },
     "BULL": {
       "samples": 422,
